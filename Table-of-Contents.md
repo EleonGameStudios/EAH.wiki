@@ -1,5 +1,22 @@
-Emp Admin Helper purpose is to support Server Owners by their job managing, observing and enhancing the Multiplayer in Empyrion.
+# First Steps
 
-Over the last 3 years more and more features got added to simplify tasks and make the experience better.
+* Prerequisite & Installation
+* Config
+* Multiple Games
+* First connect
+***
+# HowTo
+* Restore Player Backpacks
+* Restore Player Structures
 
-Please read this Wiki carefully to make full use of EAH.
+***
+
+# Features
+* Admin Profile
+* Chat
+* * Alerts
+* * Chat to player
+* * Google Translate
+* Playfield List
+* Player List
+* 
